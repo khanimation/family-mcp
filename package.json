@@ -1,0 +1,13 @@
+{
+  "name": "family-mcp",
+  "version": "0.1.0",
+  "description": "Shared Claude skills for the family, served over MCP.",
+  "type": "module",
+  "bin": { "family-mcp": "server.js" },
+  "files": ["server.js", "skills"],
+  "scripts": { "test": "node test.js" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  }
+}
